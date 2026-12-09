@@ -65,7 +65,7 @@ See **[docs/BEGINNER_SIMULATION.md](docs/BEGINNER_SIMULATION.md)** for what to c
 | Backend | Node.js, Express 5, Prisma 6 |
 | Shared | `@crm/shared` — pipeline stages |
 | Database | SQLite (local), PostgreSQL (production) |
-| Tests | Vitest (67 unit), Playwright (17 E2E) |
+| Tests | Vitest (67 unit), Playwright (13 E2E tests) |
 
 ---
 
@@ -125,7 +125,7 @@ npm run dev:all      # API :3001 + web :5173
 | `npm run seed:demo` | Reset demo workspace + sample data |
 | `npm run test:api` | API unit tests (57) |
 | `npm run test:web` | Web unit tests (10) |
-| `npm run test:e2e` | Playwright E2E (17) |
+| `npm run test:e2e` | Playwright E2E (13 tests, plus 4 login setup steps) |
 | `npm run build` | Production web build |
 | `npm run build:api` | Production API build |
 | `npm run check:prisma-schemas` | Verify SQLite/PG schema parity |

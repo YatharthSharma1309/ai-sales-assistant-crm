@@ -40,7 +40,7 @@ Database: **Neon PostgreSQL** ([console](https://console.neon.tech/app/projects/
 |------|--------|-------|
 | Unit tests (API) | Done | Vitest |
 | Unit tests (web) | Done | Vitest |
-| E2E smoke tests | Done | Playwright (17 specs) |
+| E2E smoke tests | Done | Playwright (13 tests, plus 4 login setup steps) |
 | CI on GitHub | Done | `master` branch |
 | SQLite dev / PostgreSQL prod | Done | Dual Prisma schemas |
 | Production security checks | Done | Startup validation in prod |
